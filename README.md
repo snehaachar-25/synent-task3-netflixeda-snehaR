@@ -73,3 +73,4 @@ Python, pandas, Matplotlib, Seaborn, Google Colab
 
 ## Author
 [Sneha R] - [www.linkedin.com/in/sneha-achar25]
+video link : https://lnkd.in/p/gtHvRMAJ
